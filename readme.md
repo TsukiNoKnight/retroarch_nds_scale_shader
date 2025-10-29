@@ -1,9 +1,4 @@
 # nds scale shader
-## 效果展示
-RA 缩放效果：
-![alt text](img/ra_scale.jpg)
-本Shader 缩放效果：
-![alt text](img/shader_scale.jpg)
 ## 背景介绍
 
 在 RetroArch 中模拟 Nintendo DS 游戏时，核心仅提供"左右排列"或"混合布局"两种横屏布局选项。与 Drastic 或 MelonDS 等独立模拟器相比——这些模拟器允许自由设置双屏位置和大小——RetroArch 的布局选项过于局限，无法充分利用横屏下的显示空间。
@@ -30,6 +25,12 @@ RA 缩放效果：
 7. 通过**快捷菜单 → 着色器设置 → 保存预设**保存着色器配置
 
 特别鸣谢 B站UP主 **脑浆油条** 为本项目提供的技术咨询和支持。
+
+## 效果展示
+RA 缩放效果：
+![alt text](img/ra_scale.jpg)
+本Shader 缩放效果：
+![alt text](img/shader_scale.jpg)
 
 ## Background
 
