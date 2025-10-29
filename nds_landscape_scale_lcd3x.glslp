@@ -1,0 +1,4 @@
+shaders = 1
+
+shader0 = shaders/nds_landscape_scale_lcd3x.glsl
+filter_linear0 = false
