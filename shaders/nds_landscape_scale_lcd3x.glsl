@@ -128,7 +128,7 @@ void main()
     {
         vec3 res = COMPAT_TEXTURE(Source, ((coord-topscreen_lb_position_in_pixel)*(actual_screen_size_in_pixel / topscreen_size_in_pixel) + actual_topscreen_lb_position_in_pixel)*pixel_to_norm_ratio).xyz;
 
-        vec2 angle=vec2(2.0*3.141592654)*(coord-topscreen_lb_position_in_pixel)/5.0;
+        vec2 angle=vec2(2.0*3.141592654)*(coord-topscreen_lb_position_in_pixel)*(1.0 / top_screen_scale);
         float yfactor = (brighten_scanlines + sin(angle.y)) * (1.0 / (brighten_scanlines + 1.0));
         vec3 xfactors = (brighten_lcd + sin(angle.x + offsets)) * (1.0 / (brighten_lcd + 1.0));
         vec3 color = yfactor * xfactors * res;
@@ -139,7 +139,7 @@ void main()
     {
         vec3 res = COMPAT_TEXTURE(Source, ((coord-bottomscreen_lb_position_in_pixel)*(actual_screen_size_in_pixel / bottomscreen_size_in_pixel) + actual_bottomscreen_lb_position_in_pixel)*pixel_to_norm_ratio).xyz;
 
-        vec2 angle=vec2(2.0*3.141592654)*(coord-bottomscreen_lb_position_in_pixel)/4.0;
+        vec2 angle=vec2(2.0*3.141592654)*(coord-bottomscreen_lb_position_in_pixel)*(1.0 / bottom_screen_scale);
         float yfactor = (brighten_scanlines + sin(angle.y)) * (1.0 /(brighten_scanlines + 1.0));
         vec3 xfactors = (brighten_lcd + sin(angle.x + offsets)) * (1.0 / (brighten_lcd + 1.0));
         vec3 color = yfactor * xfactors * res;
